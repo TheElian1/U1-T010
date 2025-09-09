@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>U1 T10 Breadcrumbs</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+    }
+
+    p {
+      max-width: 800px;
+      margin: 10px auto;
+      line-height: 1.6;
+    }
+
+    nav[aria-label="Breadcrumb"] {
+      margin: 20px auto;
+      max-width: 800px;
+      padding: 10px;
+      background: #ffffff;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    nav[aria-label="Breadcrumb"] ol {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav[aria-label="Breadcrumb"] li {
+      display: flex;
+      align-items: center;
+    }
+
+    nav[aria-label="Breadcrumb"] li a {
+      text-decoration: none;
+      color: #3498db;
+      transition: color 0.3s;
+    }
+
+    nav[aria-label="Breadcrumb"] li a:hover {
+      color: #1d6fa5;
+    }
+
+    nav[aria-label="Breadcrumb"] li::after {
+      content: ">";
+      margin: 0 8px;
+      color: #7f8c8d;
+    }
+
+    nav[aria-label="Breadcrumb"] li:last-child::after {
+      content: "";
+    }
+
+    nav[aria-label="Breadcrumb"] li:last-child {
+      font-weight: bold;
+      color: #2c3e50;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>U1 T10 Breadcrumbs</h1>
+
+  <p>
+    Los <b>breadcrumbs</b> ("migas de pan") es un elemento de navegación secundaria
+    que ayuda a los usuarios a saber en qué parte del sitio se encuentran y les permite regresar
+    fácilmente a páginas anteriores dentro de la estructura de la misma pagina.
+  </p>
+
+  <nav aria-label="Breadcrumb">
+    <ol>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="contactos.html">Contactos</a></li>
+      <li><a href="trayectoria.html">Trayectoria</a></li>
+    </ol>
+  </nav>
+
+</body>
+</html>
